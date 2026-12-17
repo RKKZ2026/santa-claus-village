@@ -1,0 +1,6 @@
+231 building geometries preserved exactly
+village.glb bytes 4547524 triangles 60358 materials 28 valid textures 11
+santa-office.glb bytes 403916 triangles 3955 materials 17 valid textures 11
+hotel-reception.glb bytes 255024 triangles 1861 materials 13 valid textures 11
+tileset georeference preserved; correct bounds and GLB; offline viewer payload identical
+6 tower roofs: identical centres, matching perimeter vertex counts and exact support heights

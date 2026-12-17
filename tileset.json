@@ -1,0 +1,57 @@
+{
+  "asset": {
+    "version": "1.1",
+    "tilesetVersion": "3.0"
+  },
+  "geometricError": 0,
+  "root": {
+    "boundingVolume": {
+      "box": [
+        -8.09488046349793,
+        -72.20170430838104,
+        13.375,
+        561.0127780474407,
+        0,
+        0,
+        0,
+        559.495432144602,
+        0,
+        0,
+        0,
+        13.575
+      ]
+    },
+    "geometricError": 0,
+    "refine": "ADD",
+    "transform": [
+      -0.43597926201838827,
+      0.8999567117866846,
+      0,
+      0,
+      -0.8255874676065297,
+      -0.3999514756039073,
+      0.3980504371223508,
+      0,
+      0.35822816251788325,
+      0.17354173582269936,
+      0.9173635318164253,
+      0,
+      2291359.6958126407,
+      1110037.0674671535,
+      5828516.032984882,
+      1
+    ],
+    "content": {
+      "uri": "village.glb"
+    }
+  },
+  "extras": {
+    "attribution": "\u00a9 OpenStreetMap contributors; ODbL 1.0 \u2014 https://www.openstreetmap.org/copyright",
+    "origin": [
+      25.8476222222,
+      66.5436416667,
+      190.0
+    ],
+    "heightNote": "Approximate flat ellipsoid altitude; no DEM. Adjust to match target terrain. Building roof forms and facades are visual estimates."
+  }
+}

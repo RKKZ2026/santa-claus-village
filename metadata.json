@@ -1,0 +1,1347 @@
+{
+  "buildings": 231,
+  "roads": 173,
+  "landmarks": 26,
+  "trees": 184,
+  "height_sources": {
+    "estimated_from_levels": 11,
+    "estimated_by_type": 204,
+    "estimated_landmark": 3,
+    "osm_height": 13
+  },
+  "skipped_building_ids": [],
+  "bbox": [
+    25.835,
+    66.538,
+    25.86,
+    66.548
+  ],
+  "anchor": [
+    25.8476222222,
+    66.5436416667
+  ],
+  "ellipsoid_height_approx_m": 190.0,
+  "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=25.835,66.538,25.86,66.548",
+  "attribution": "© OpenStreetMap contributors; ODbL 1.0 — https://www.openstreetmap.org/copyright",
+  "model_version": "3.0-winter",
+  "roof_audit": [
+    {
+      "kind": "gable",
+      "support_vertices": 13,
+      "roof_vertices": 13,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "hip",
+      "support_vertices": 38,
+      "roof_vertices": 38,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 36,
+      "roof_vertices": 36,
+      "overhang_m": 0.16
+    },
+    {
+      "kind": "spire",
+      "support_center": [
+        -1.5,
+        -28.1
+      ],
+      "roof_center": [
+        -1.5,
+        -28.1
+      ],
+      "center_offset_m": 0.0,
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 1.6,
+      "wall_top_m": 8.95,
+      "soffit_m": 8.95
+    },
+    {
+      "kind": "spire",
+      "support_center": [
+        40.6,
+        -24.8
+      ],
+      "roof_center": [
+        40.6,
+        -24.8
+      ],
+      "center_offset_m": 0.0,
+      "support_vertices": 16,
+      "roof_vertices": 16,
+      "overhang_m": 1.25,
+      "wall_top_m": 5.4,
+      "soffit_m": 5.4
+    },
+    {
+      "kind": "hip",
+      "support_vertices": 42,
+      "roof_vertices": 42,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "spire",
+      "support_center": [
+        -205.0,
+        -49.0
+      ],
+      "roof_center": [
+        -205.0,
+        -49.0
+      ],
+      "center_offset_m": 0.0,
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.85,
+      "wall_top_m": 7.5,
+      "soffit_m": 7.5
+    },
+    {
+      "kind": "spire",
+      "support_center": [
+        -231.0,
+        -73.0
+      ],
+      "roof_center": [
+        -231.0,
+        -73.0
+      ],
+      "center_offset_m": 0.0,
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.85,
+      "wall_top_m": 7.6,
+      "soffit_m": 7.6
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 11,
+      "roof_vertices": 11,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 12,
+      "roof_vertices": 12,
+      "overhang_m": 0.17
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 11,
+      "roof_vertices": 11,
+      "overhang_m": 0.17
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 9,
+      "roof_vertices": 9,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "hip",
+      "support_vertices": 17,
+      "roof_vertices": 17,
+      "overhang_m": 0.48
+    },
+    {
+      "kind": "spire",
+      "support_center": [
+        -106.49379630395372,
+        -67.9696350683175
+      ],
+      "roof_center": [
+        -106.49379630395372,
+        -67.9696350683175
+      ],
+      "center_offset_m": 0.0,
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.94,
+      "wall_top_m": 9.2,
+      "soffit_m": 9.2
+    },
+    {
+      "kind": "spire",
+      "support_center": [
+        -132.5,
+        -51.5
+      ],
+      "roof_center": [
+        -132.5,
+        -51.5
+      ],
+      "center_offset_m": 0.0,
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.65,
+      "wall_top_m": 8.4,
+      "soffit_m": 8.4
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 18,
+      "roof_vertices": 18,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 11,
+      "roof_vertices": 11,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 9,
+      "roof_vertices": 9,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 9,
+      "roof_vertices": 9,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 12,
+      "roof_vertices": 12,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 7,
+      "roof_vertices": 7,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 11,
+      "roof_vertices": 11,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 9,
+      "roof_vertices": 9,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 12,
+      "roof_vertices": 12,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 12,
+      "roof_vertices": 12,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 10,
+      "roof_vertices": 10,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 6,
+      "roof_vertices": 6,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 19,
+      "roof_vertices": 19,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 19,
+      "roof_vertices": 19,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 10,
+      "roof_vertices": 10,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 10,
+      "roof_vertices": 10,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 10,
+      "roof_vertices": 10,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 3,
+      "roof_vertices": 3,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 8,
+      "roof_vertices": 8,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    },
+    {
+      "kind": "gable",
+      "support_vertices": 4,
+      "roof_vertices": 4,
+      "overhang_m": 0.35
+    }
+  ],
+  "texture_count": 11,
+  "photo_informed_building_count": 5,
+  "triangles": 60358,
+  "glb_bytes": 4547524
+}

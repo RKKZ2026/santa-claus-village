@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Santa Claus Village · 3D Winter v3</title>
+<style>
+:root{color-scheme:light;--ink:#193444;--line:#cbd9e1;--bg:#edf3f6}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px system-ui,sans-serif;color:var(--ink);min-height:100dvh;display:flex;flex-direction:column}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:15px;background:#fff;padding:18px 24px;border-bottom:1px solid var(--line)}h1{font-size:clamp(20px,3vw,26px);margin:0 0 3px}small{color:#627988}.actions{display:flex;gap:7px;flex-wrap:wrap}button,a.download{border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink);padding:9px 12px;text-decoration:none;cursor:pointer}button.active{background:#193b4e;color:white;border-color:#193b4e}button:hover:not(.active),a:hover{background:#e5edf2}main{position:relative;flex:1;min-height:420px;height:calc(100dvh - 150px)}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.hint{position:absolute;bottom:16px;left:16px;padding:11px 14px;color:#415763;background:#ffffffdc;border:1px solid var(--line);border-radius:10px;pointer-events:none;font-size:13px;line-height:1.5}.status{position:absolute;left:50%;top:50%;width:min(85%,440px);transform:translate(-50%,-50%);background:white;padding:18px 22px;border-radius:15px;box-shadow:0 4px 18px #4c6c7c28;text-align:center}.compass{position:absolute;top:16px;right:16px;background:#fff;border:1px solid var(--line);border-radius:50%;width:52px;height:52px;text-align:center;font-weight:bold;padding:3px;line-height:1.3;color:#9c3430}.compass span{font-size:23px}footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 24px;font-size:12px;border-top:1px solid var(--line);background:#fff;color:#5f7887}footer a{color:#265663}@media(max-width:700px){header,footer{padding:12px}main{height:calc(100dvh - 225px)}.hint{font-size:11px}}
+</style></head><body>
+<header><div><h1>Деревня Санта-Клауса · зимняя модель</h1><small>Рованиеми · 231 здание · геопривязка WGS 84</small></div><div class="actions"><button data-view="office" class="active">Резиденция Санты</button><button data-view="hotel">Отель</button><button data-view="all">Вся деревня</button><button id="reset">Сбросить</button><a class="download" href="village.glb" download>GLB</a></div></header>
+<main><canvas id="scene" aria-label="Трёхмерная модель деревни"></canvas><div class="status" id="status">Загрузка 3D-модели…</div><div class="compass" id="compass"><span>▲</span><br>N</div><div class="hint">Перетаскивание — вращение<br>Колесо / жест — масштаб<br>Shift + перетаскивание — смещение</div></main>
+<footer><span>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0 · Реконструкция по фото, не обмеры</span><span><a href="tileset.json">3D Tiles</a> · <a href="buildings.json">GeoJSON</a> · <a href="style.json">MapLibre Style</a></span></footer>
+<script>
+(async()=>{
+ const canvas=document.querySelector('#scene'), status=document.querySelector('#status');
+ try {
+ const gl=canvas.getContext('webgl2',{antialias:true,alpha:false});if(!gl)throw Error('WebGL 2 недоступен. Откройте GLB в Blender.');
+ let ab;try{const res=await fetch('village.glb');if(!res.ok)throw Error();ab=await res.arrayBuffer()}catch{const str=atob(document.getElementById('offline').textContent.trim());ab=Uint8Array.from(str,c=>c.charCodeAt(0)).buffer}
+ const dv=new DataView(ab);if(dv.getUint32(0,true)!==0x46546c67)throw Error('Неверный GLB');
+ const jslen=dv.getUint32(12,true),data=JSON.parse(new TextDecoder().decode(new Uint8Array(ab,20,jslen))),start=28+jslen;
+ const vertex=`#version 300 es
+ in vec3 pos;in vec3 norm;in vec2 texCoord;uniform vec3 right,up,forward,target;uniform vec2 halfSize;out vec3 n;out vec2 uv;
+ void main(){vec3 p=pos-target;gl_Position=vec4(dot(p,right)/halfSize.x,dot(p,up)/halfSize.y,-dot(p,forward)/3000.,1.);n=norm;uv=texCoord;}`;
+ const fragment=`#version 300 es
+ precision highp float;in vec3 n;in vec2 uv;uniform sampler2D tex;uniform vec3 color,emissive;uniform bool textured;out vec4 frag;
+ void main(){vec3 base=color*(textured?texture(tex,uv).rgb:vec3(1.));vec3 normal=normalize(n);if(!gl_FrontFacing)normal=-normal;float d=max(0.,dot(normal,normalize(vec3(-.40,.81,-.45))));float f=max(0.,dot(normal,normalize(vec3(.55,.60,.58))));vec3 light=base*(.48+d*.57+f*.17)+emissive;frag=vec4(pow(clamp(light,0.,1.),vec3(1./2.2)),1.);}`;
+ function shader(type,code){const s=gl.createShader(type);gl.shaderSource(s,code);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
+ const pr=gl.createProgram();gl.attachShader(pr,shader(gl.VERTEX_SHADER,vertex));gl.attachShader(pr,shader(gl.FRAGMENT_SHADER,fragment));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(pr));gl.useProgram(pr);
+ const loc=Object.fromEntries(['right','up','forward','target','halfSize','color','emissive','textured','tex'].map(x=>[x,gl.getUniformLocation(pr,x)])),al=Object.fromEntries(['pos','norm','texCoord'].map(x=>[x,gl.getAttribLocation(pr,x)]));
+ const buffer=(v,target)=>{const a=data.bufferViews[v];const buf=gl.createBuffer();gl.bindBuffer(target,buf);gl.bufferData(target,new Uint8Array(ab,start+(a.byteOffset||0),a.byteLength),gl.STATIC_DRAW);return buf};
+ const textures=[];
+ gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+ for(const tx of data.textures){const im=data.images[tx.source],v=data.bufferViews[im.bufferView],blob=new Blob([new Uint8Array(ab,start+(v.byteOffset||0),v.byteLength)],{type:im.mimeType});let bitmap;
+ if(window.createImageBitmap){bitmap=await createImageBitmap(blob,{colorSpaceConversion:'none'})}else{bitmap=await new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=reject;img.src=URL.createObjectURL(blob)})}
+ const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.SRGB8_ALPHA8,gl.RGBA,gl.UNSIGNED_BYTE,bitmap);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.REPEAT);gl.generateMipmap(gl.TEXTURE_2D);textures.push(t);if(bitmap.close)bitmap.close();
+ }
+ const prims=data.meshes[0].primitives.map(p=>{const a=data.accessors[p.attributes.POSITION],idx=data.accessors[p.indices],mat=data.materials[p.material],pbr=mat.pbrMetallicRoughness;const vao=gl.createVertexArray();gl.bindVertexArray(vao);gl.bindBuffer(gl.ARRAY_BUFFER,buffer(a.bufferView,gl.ARRAY_BUFFER));for(const [k,n,o] of [['pos',3,0],['norm',3,12],['texCoord',2,24]]){gl.enableVertexAttribArray(al[k]);gl.vertexAttribPointer(al[k],n,gl.FLOAT,false,32,o)}gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,buffer(idx.bufferView,gl.ELEMENT_ARRAY_BUFFER));return {vao,count:idx.count,type:idx.componentType,color:pbr.baseColorFactor.slice(0,3),em:mat.emissiveFactor||[0,0,0],tex:pbr.baseColorTexture?textures[pbr.baseColorTexture.index]:null}});
+ gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.clearColor(.91,.947,.964,1);gl.uniform1i(loc.tex,0);
+ const presets={office:{target:[8,10,30],half:39,yaw:-2.38,pitch:.48},hotel:{target:[-126,8,66],half:30,yaw:2.65,pitch:.45},all:{target:[-35,0,60],half:650,yaw:-1.8,pitch:.72}};
+ let target,half,yaw,pitch,mode='office';
+ function draw(){const d=Math.min(devicePixelRatio||1,2),w=Math.round(canvas.clientWidth*d),h=Math.round(canvas.clientHeight*d);if(!w||!h)return;if(w!==canvas.width||h!==canvas.height){canvas.width=w;canvas.height=h}gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ const sy=Math.sin(yaw),cy=Math.cos(yaw),sp=Math.sin(pitch),cp=Math.cos(pitch),right=[cy,0,-sy],up=[-sy*sp,cp,-cy*sp],front=[sy*cp,sp,cy*cp],hh=half*Math.max(1,h/w);
+ gl.uniform3fv(loc.right,right);gl.uniform3fv(loc.up,up);gl.uniform3fv(loc.forward,front);gl.uniform3fv(loc.target,target);gl.uniform2f(loc.halfSize,hh*w/h,hh);
+ for(const p of prims){gl.bindVertexArray(p.vao);gl.uniform3fv(loc.color,p.color);gl.uniform3fv(loc.emissive,p.em);gl.uniform1i(loc.textured,p.tex?1:0);gl.bindTexture(gl.TEXTURE_2D,p.tex);gl.drawElements(gl.TRIANGLES,p.count,p.type,0)}
+ document.querySelector('#compass').style.transform='rotate('+(-yaw*180/Math.PI)+'deg)';
+ }
+ function preset(next){mode=next;const p=presets[next];target=[...p.target];half=p.half;yaw=p.yaw;pitch=p.pitch;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===next));draw()}
+ const touches=new Map();let drag=null;
+ canvas.addEventListener('pointerdown',e=>{touches.set(e.pointerId,[e.clientX,e.clientY]);drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});
+ canvas.addEventListener('pointermove',e=>{if(!touches.has(e.pointerId))return;const old=touches.get(e.pointerId);if(touches.size===2){const other=[...touches.entries()].find(([id])=>id!==e.pointerId)[1],d0=Math.hypot(old[0]-other[0],old[1]-other[1]),d1=Math.hypot(e.clientX-other[0],e.clientY-other[1]);if(d0>5&&d1>5)half=Math.min(1500,Math.max(7,half*d0/d1))}else{const dx=e.clientX-old[0],dy=e.clientY-old[1];if(e.shiftKey){const f=2*half/canvas.clientHeight;target[0]-=dx*f*Math.cos(yaw)+dy*f*Math.sin(yaw);target[2]+=dx*f*Math.sin(yaw)-dy*f*Math.cos(yaw)}else{yaw+=dx*.006;pitch=Math.min(1.54,Math.max(.08,pitch+dy*.006))}}touches.set(e.pointerId,[e.clientX,e.clientY]);draw()});
+ function end(e){touches.delete(e.pointerId)}canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
+ canvas.addEventListener('wheel',e=>{e.preventDefault();half=Math.min(1500,Math.max(7,half*Math.exp(e.deltaY*.001)));draw()},{passive:false});
+ document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>preset(b.dataset.view));document.querySelector('#reset').onclick=()=>preset(mode);status.remove();preset('office');new ResizeObserver(draw).observe(canvas)
+ } catch(e){status.innerHTML='';status.textContent='Не удалось отобразить 3D: '+e.message;console.error(e)}
+})();
+</script>
+<script type="application/octet-stream" id="offline">__GLB__</script></body></html>
