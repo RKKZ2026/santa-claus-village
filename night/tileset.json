@@ -1,7 +1,7 @@
 {
   "asset": {
     "version": "1.1",
-    "tilesetVersion": "5.0-v5/night"
+    "tilesetVersion": "5.1-night"
   },
   "geometricError": 0,
   "root": {
@@ -36,9 +36,9 @@
       0.17354173582269936,
       0.9173635318164253,
       0,
-      2291359.6958126407,
-      1110037.0674671535,
-      5828516.032984882,
+      2291362.561637941,
+      1110038.4558010402,
+      5828523.371893136,
       1
     ],
     "content": {
@@ -50,8 +50,8 @@
     "origin": [
       25.8476222222,
       66.5436416667,
-      190.0
+      198
     ],
-    "heightNote": "Approximate flat ellipsoid altitude; no DEM. Adjust to match target terrain. Building roof forms and facades are visual estimates."
+    "heightNote": "Flat surface raised 8 m to clear terrain. Estimated clearance, not a surveyed elevation."
   }
 }
